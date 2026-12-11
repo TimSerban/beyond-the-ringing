@@ -1,6 +1,8 @@
 # Beyond the Ringing
 
-A SerbanCare educational guide by Tim Serban, prepared for private review. Website publication has not been enabled.
+A SerbanCare educational guide by Tim Serban.
+
+Live website: https://timserban.github.io/beyond-the-ringing/
 
 ## Premium design
 
@@ -23,4 +25,4 @@ The page is educational, not a diagnosis or clinically validated treatment. Digi
 
 ## Publication
 
-Keep this repository private until Tim approves public release. GitHub Pages is not enabled. Free GitHub Pages normally requires a public repository. Once publication is approved, configure Settings → Pages → Deploy from a branch → main → /(root). Verify the resulting HTTPS address before linking from Squarespace with an ordinary Button block. A password on Squarespace does not protect a separate GitHub Pages destination.
+Published with Tim’s approval on GitHub Pages from main / (root). The repository and website are public. The Squarespace Beyond the Ringing welcome page links to the live website and remains disabled for review. No Squarespace plan upgrade is needed for its HTML/CSS welcome page and ordinary link.
